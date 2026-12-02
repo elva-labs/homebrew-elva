@@ -1,6 +1,6 @@
 cask "awsesh-desktop" do
-  version "1.5.0"
-  sha256 "81cba544853e701e7c80faac577ad7ba12f5cf9065c26bfa765e0f857c6da0a2"
+  version "1.6.0"
+  sha256 "b517a97911e89200c11cd5221536a98e11b04f857aad1e60f3bbd7ea6f2a68f9"
 
   url "https://github.com/elva-labs/awsesh/releases/download/v#{version}/awsesh-desktop-darwin-arm64.zip"
   name "Sesh"
