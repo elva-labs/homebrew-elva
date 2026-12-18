@@ -1,13 +1,13 @@
 cask "chord@beta" do
-  version "1.0.0-beta.27"
+  version "1.0.0-beta.28"
 
   on_arm do
-    sha256 "eeb88654a7c29db066742b6c340e50e09874d6263d77a81a1781ed3e6876d952"
+    sha256 "33d85f5187f082040967f290ee40730742a047a71835076f799d3573ec705d81"
 
     url "https://github.com/elva-labs/chord/releases/download/v#{version}/Chord_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "4199d950aaa5e3a421c94564948410aea7077c70094a2a57351febb2ad0a769e"
+    sha256 "f57c828a992a3e078c9070f7ee063d93a286a0f5e8dcb2d3e2dd963bf4956bf7"
 
     url "https://github.com/elva-labs/chord/releases/download/v#{version}/Chord_#{version}_x64.dmg"
   end
@@ -43,5 +43,9 @@ cask "chord@beta" do
     "~/Library/Caches/com.elva-labs.agent-workbench",
     "~/Library/Preferences/com.elva-labs.agent-workbench.plist",
     "~/Library/WebKit/com.elva-labs.agent-workbench",
+    "~/Library/Application Support/com.elvalabs.chord",
+    "~/Library/Caches/com.elvalabs.chord",
+    "~/Library/Preferences/com.elvalabs.chord.plist",
+    "~/Library/WebKit/com.elvalabs.chord",
   ]
 end
