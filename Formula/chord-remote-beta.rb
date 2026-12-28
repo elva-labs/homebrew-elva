@@ -4,28 +4,28 @@
 class ChordRemoteBeta < Formula
   desc "Chord on another machine: the daemon a desktop opens projects through"
   homepage "https://github.com/elva-labs/chord"
-  version "1.0.0-beta.44"
+  version "1.0.0-beta.45"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-darwin-aarch64"
-      sha256 "4af8dac27e4590fd6bfa667288644fc94764eae90f0dcefbfface228a1092f91"
+      sha256 "6d513110353fec4acd53fe3580eb3512091b4cd302eda61adc12622297de58e1"
     end
     on_intel do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-darwin-x86_64"
-      sha256 "4acbc78a41680e607625d746981f2e44a1f2459043566404ace01393eb08dcee"
+      sha256 "b9a803f1939d8b919122a9b856eaea3ae56444e10533650d46423aff7565c81e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-linux-aarch64"
-      sha256 "8f2afb51467bb3ffac30a8ef791571f07524571825a2555549b3229324754869"
+      sha256 "3ab1c01435840819cae5dc08e1297208063894e9c08cc3de9cf7aa147df6f108"
     end
     on_intel do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-linux-x86_64"
-      sha256 "aec00271b7a7ce548061331018bdc388dc0de0208678d380b97c8cd476076b11"
+      sha256 "97e0014920f560873f877456c854769ba37ffd24ab0555bd27bd78a1ee5c4013"
     end
   end
 
