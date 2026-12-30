@@ -4,28 +4,28 @@
 class ChordRemoteBeta < Formula
   desc "Chord on another machine: the daemon a desktop opens projects through"
   homepage "https://github.com/elva-labs/chord"
-  version "1.0.0-beta.48"
+  version "1.0.0-beta.49"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-darwin-aarch64"
-      sha256 "618cc31be8d8460106e86cde826d4cebc267bcf7bc6bdd0847a5a788125ee9ac"
+      sha256 "8799d3d142dcca35583c5068f9bb38e24a7dbd6fe3d10d2edca2d1bb65d23c0f"
     end
     on_intel do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-darwin-x86_64"
-      sha256 "70e943cf531b6d1caac24f78e3aa7cf134f198522996230b8adaa8f9066df838"
+      sha256 "4f3ccb9d18d1a173060c32098cb6c2edf757d7bacf1eb0c30f8be7df6eab1bc6"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-linux-aarch64"
-      sha256 "0f2c47e7bdd59e03f2af017983c8884056f6503bb753b4b268c5d7aa5a30bfb9"
+      sha256 "43e98e2c1a59d173263d30f0d715589988a986a182335e2004fd52896bed3ef1"
     end
     on_intel do
       url "https://github.com/elva-labs/chord/releases/download/v#{version}/chord-remote-linux-x86_64"
-      sha256 "850313f40d09f0442dfd06bb1238f8b954bccdf22beb4937b3f60600c9b81ce0"
+      sha256 "5b9e259ad24e44f7141b6528499845829656645c6a48ed7e189017cc47cfe73b"
     end
   end
 
