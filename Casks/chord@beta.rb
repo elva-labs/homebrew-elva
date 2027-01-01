@@ -1,13 +1,13 @@
 cask "chord@beta" do
-  version "1.0.0-beta.51"
+  version "1.0.0-beta.52"
 
   on_arm do
-    sha256 "62aa9b0d6cd8206cf48c98c5d220626045b8b5f0f8a6e58729cc0ece5e5fe2c4"
+    sha256 "b0ac2fbf0da046b01bd1c8be2c3395778ef0759f74b48579b50acdfacfa18518"
 
     url "https://github.com/elva-labs/chord/releases/download/v#{version}/Chord_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "2dcb761486e66520110fd106e5a8cfa6c5f69636d42fc3dd26c84dabb73029c3"
+    sha256 "1d029216e0569bda9ccd00333700c84e9911332aaff8773cb20a3edcab2264af"
 
     url "https://github.com/elva-labs/chord/releases/download/v#{version}/Chord_#{version}_x64.dmg"
   end
